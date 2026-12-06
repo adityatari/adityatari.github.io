@@ -224,6 +224,25 @@
             left: 0;
         }
 
+        .project-link {
+            display: inline-block;
+            margin-top: 0.5rem;
+            margin-right: 1rem;
+            color: #667eea;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
+        .project-meta {
+            color: #868e96;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
         .tools-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -316,7 +335,7 @@
             <h1>Machine Learning Engineer</h1>
             <p class="subtitle">Biometric Security & DevOps Specialist</p>
             <div class="social-links">
-                <a href="https://linkedin.com/in/adityatari" class="social-link" target="_blank">
+                <a href="https://in.linkedin.com/in/aditya-tari-071aa8339" class="social-link" target="_blank">
                     <svg class="social-icon" viewBox="0 0 24 24">
                         <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                     </svg>
@@ -430,7 +449,73 @@
             </section>
 
             <section class="section">
-                <h2>Tools & Technologies</h2>
+                <h2>Earlier Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-title"><div class="project-icon"></div>ML Algorithm Recommender</div>
+                        <div class="project-meta">Python, Flask, Bootstrap &bull; Team project</div>
+                        <div class="project-section">
+                            <h4>Problem:</h4>
+                            <p>Choosing the right machine learning algorithm usually means trying many by hand or asking an expert.</p>
+                        </div>
+                        <div class="project-section">
+                            <h4>What it does:</h4>
+                            <ul>
+                                <li>A web app where you upload a dataset and pick the problem type: regression, classification or clustering.</li>
+                                <li>It runs the experiments for you and shows a ranked list of algorithms with their results.</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/ItProject1920/data-science-project" target="_blank" rel="noopener">Code</a>
+                        <a class="project-link" href="https://youtu.be/DIy-OfDKNnc" target="_blank" rel="noopener">Demo video</a>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-title"><div class="project-icon"></div>Swasthya</div>
+                        <div class="project-meta">HTML &bull; Team project, 2019</div>
+                        <div class="project-section">
+                            <h4>Problem:</h4>
+                            <p>Patients often do not understand their illness or treatment, and health officials get little early warning of disease outbreaks.</p>
+                        </div>
+                        <div class="project-section">
+                            <h4>What it does:</h4>
+                            <ul>
+                                <li>A patient app to reduce the information gap between patient and doctor.</li>
+                                <li>A doctor and government app to monitor outbreaks, using crowdsourced information.</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/nayaknyk/swasthya" target="_blank" rel="noopener">Code</a>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-title"><div class="project-icon"></div>GEC Ventilator Project</div>
+                        <div class="project-meta">C++ (Arduino) &bull; 2020</div>
+                        <div class="project-section">
+                            <h4>What it has:</h4>
+                            <ul>
+                                <li>Arduino test code for the ventilator hardware: a flow sensor, a motor driven by a potentiometer, a relay, and a scan of connected sensors.</li>
+                            </ul>
+                        </div>
+                        <a class="project-link" href="https://github.com/adityatari/GEC-Ventilator-Project" target="_blank" rel="noopener">Code</a>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-title"><div class="project-icon"></div>eduCounselAI</div>
+                        <div class="project-meta">Python &bull; Unfinished</div>
+                        <div class="project-section">
+                            <h4>Goal:</h4>
+                            <p>An AI video bot that counsels students who want to study abroad, with human-like conversation and personal guidance.</p>
+                        </div>
+                        <div class="project-section">
+                            <h4>Status:</h4>
+                            <p>Incomplete. The language model and the video player thread still have issues.</p>
+                        </div>
+                        <a class="project-link" href="https://github.com/adityatari/eduCounselAI" target="_blank" rel="noopener">Code</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Tools &amp; Technologies</h2>
                 <div class="tools-grid">
                     <div class="tool-category">
                         <h3>Machine Learning</h3>
